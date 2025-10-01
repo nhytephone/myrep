@@ -1,5 +1,13 @@
 - [ ] Solar
+-  [ ] PV Mounts
+-  [ ] PV Wires
+-  [ ] PV Shutoff
+-  [ ] Inverter Mounting
+-  [ ] Battery BMS
+-  [ ] Battery Wiring
+-  [ ] Battery Mounting
 - [ ] AI Chat
 - [ ] AI image
 - [ ] Office Interior
 - [ ] Office Exterior
+- [ ] 
